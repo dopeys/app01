@@ -1,36 +1,260 @@
 [
   {
-    "listTitle": "Cannes 2026 Official Selection",
+    "listTitle": "Venice 2026 Official Selection",
     "listSystemImage": "laurel.leading",
     "listColorHex": "D4AF37",
     "displayOrder": 10,
     "movieTMDBIDs": [
       {
-        "tmdbID": 1442669,
+        "tmdbID": 1733908,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1088548,
+        "tmdbID": 1736490,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1157869,
+        "tmdbID": 1597199,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1258181,
+        "tmdbID": 1532610,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1422041,
+        "tmdbID": 1430815,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1437981,
+        "tmdbID": 1632188,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1013822,
+        "tmdbID": 1511780,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1429713,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1429602,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1073100,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1591675,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1483525,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 891621,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1499546,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1375441,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1576934,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1480672,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1412795,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1497946,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1473784,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1730542,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1736461,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1597196,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1632103,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1736497,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1736499,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1593299,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1404592,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1554129,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1510542,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1470034,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1531947,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1544437,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1736501,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1699532,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1404588,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1736503,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1724831,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1562901,
+        "mediaType": "movie"
+      }
+    ]
+  },
+  {
+    "listTitle": "Toronto 2026 Official Selection",
+    "listSystemImage": "leaf.fill",
+    "listColorHex": "E31837",
+    "displayOrder": 20,
+    "movieTMDBIDs": [
+      {
+        "tmdbID": 1084409,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1429592,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1489932,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1484085,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1537546,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1050981,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1473784,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1444454,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1575461,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1551451,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1735917,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1381221,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1567265,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1127282,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1578210,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1554807,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1288069,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1418428,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1476832,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1458099,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1247662,
+        "mediaType": "movie"
+      },
+      {
+        "tmdbID": 1534221,
         "mediaType": "movie"
       },
       {
@@ -38,79 +262,23 @@
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1182935,
+        "tmdbID": 1544905,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1507877,
+        "tmdbID": 717041,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1553969,
+        "tmdbID": 1473439,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1058424,
+        "tmdbID": 1088548,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1448971,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1473148,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1318864,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1401459,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1191818,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1437925,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1437696,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1458914,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1074074,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 848700,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1240889,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1661926,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 947493,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1405200,
-        "mediaType": "movie"
-      },
-      {
-        "tmdbID": 1666683,
+        "tmdbID": 1630464,
         "mediaType": "movie"
       },
       {
@@ -118,71 +286,59 @@
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1490241,
+        "tmdbID": 1437981,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1404582,
+        "tmdbID": 1599230,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1210268,
+        "tmdbID": 1603262,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1661932,
+        "tmdbID": 1559269,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1529849,
+        "tmdbID": 1625126,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1441105,
+        "tmdbID": 1401459,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1544163,
+        "tmdbID": 1473148,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1655419,
+        "tmdbID": 1551179,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1560309,
-        "mediaType": "movie"
-      }
-    ]
-  },
-  {
-    "listTitle": "Berlinale 2026 Official Selection",
-    "listSystemImage": "teddybear.fill",
-    "listColorHex": "E32636",
-    "displayOrder": 20,
-    "movieTMDBIDs": [
-      {
-        "tmdbID": 1315657,
+        "tmdbID": 1729732,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1401106,
+        "tmdbID": 1658272,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1279548,
+        "tmdbID": 1632166,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1130948,
+        "tmdbID": 1286656,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1176962,
+        "tmdbID": 1734769,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1152312,
+        "tmdbID": 1532610,
         "mediaType": "movie"
       },
       {
@@ -190,83 +346,83 @@
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1279865,
+        "tmdbID": 1422041,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1119547,
+        "tmdbID": 1090025,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1135582,
+        "tmdbID": 1591675,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1001375,
+        "tmdbID": 1381078,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1299061,
+        "tmdbID": 848700,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1378791,
+        "tmdbID": 1497946,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1437703,
+        "tmdbID": 1584855,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1527449,
+        "tmdbID": 1736689,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1021848,
+        "tmdbID": 1483525,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1426957,
+        "tmdbID": 1370191,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 964849,
+        "tmdbID": 1613284,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1376457,
+        "tmdbID": 1074074,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 884692,
+        "tmdbID": 1391239,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1476362,
+        "tmdbID": 1241907,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1619820,
+        "tmdbID": 1376284,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1619815,
+        "tmdbID": 1458914,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1425784,
+        "tmdbID": 1562777,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1241046,
+        "tmdbID": 1182935,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1280015,
+        "tmdbID": 1634230,
         "mediaType": "movie"
       },
       {
-        "tmdbID": 1599779,
+        "tmdbID": 1437396,
         "mediaType": "movie"
       }
     ]
